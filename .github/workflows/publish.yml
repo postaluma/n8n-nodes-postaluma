@@ -1,0 +1,21 @@
+# Works once this folder is a public repository of its own: n8n only verifies
+# packages that GitHub built and published (docs/automation-tools.md).
+name: Publish
+on:
+  push:
+    tags: ['*.*.*']
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+      - run: npm ci
+      - run: npm test
+      # npm trusts this workflow ("Trusted Publishers"), so there is no token.
+      - run: npm run release
