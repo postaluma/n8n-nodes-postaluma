@@ -1,0 +1,54 @@
+{
+  "name": "@postaluma/n8n-nodes-postaluma",
+  "version": "0.1.0",
+  "description": "Plan and publish social media posts from n8n with Postaluma",
+  "license": "MIT",
+  "homepage": "https://postaluma.com/integrations/n8n",
+  "keywords": [
+    "n8n-community-node-package",
+    "social media",
+    "scheduler",
+    "postaluma"
+  ],
+  "author": {
+    "name": "Postaluma",
+    "email": "support@postaluma.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/postaluma/n8n-nodes-postaluma.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "test": "npm run build && node --test",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/PostalumaApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Postaluma/Postaluma.node.js",
+      "dist/nodes/PostalumaTrigger/PostalumaTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.7.4",
+    "eslint": "9.32.0",
+    "n8n-workflow": "*",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
