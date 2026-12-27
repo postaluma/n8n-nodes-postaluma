@@ -1,0 +1,21 @@
+{
+	"node": "@postaluma/n8n-nodes-postaluma.postalumaTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Communication"],
+	"alias": [
+		"social media",
+		"scheduler",
+		"Instagram",
+		"TikTok",
+		"YouTube",
+		"Threads",
+		"Bluesky",
+		"Mastodon",
+		"Facebook"
+	],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://postaluma.com/integrations/n8n" }],
+		"primaryDocumentation": [{ "url": "https://postaluma.com/integrations/n8n" }]
+	}
+}
