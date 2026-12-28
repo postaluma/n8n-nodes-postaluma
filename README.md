@@ -4,9 +4,7 @@ Plan and publish social media posts from your n8n workflows with [Postaluma](htt
 
 ## Installation
 
-> The package isn’t on npm yet. Until it is, use n8n’s “HTTP Request” step: [how that works](https://postaluma.com/integrations/n8n).
-
-In n8n, open **Settings → Community Nodes → Install** and enter `@postaluma/n8n-nodes-postaluma`. More in [n8n's guide](https://docs.n8n.io/integrations/community-nodes/installation/).
+In n8n, open **Settings → Community Nodes → Install** and enter `n8n-nodes-postaluma`. More in [n8n's guide](https://docs.n8n.io/integrations/community-nodes/installation/).
 
 ## Credentials
 

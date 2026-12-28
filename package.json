@@ -1,6 +1,6 @@
 {
-  "name": "@postaluma/n8n-nodes-postaluma",
-  "version": "0.1.0",
+  "name": "n8n-nodes-postaluma",
+  "version": "0.1.1",
   "description": "Plan and publish social media posts from n8n with Postaluma",
   "license": "MIT",
   "homepage": "https://postaluma.com/integrations/n8n",

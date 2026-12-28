@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Built and published by GitHub. Nothing else changed
+
 ## 0.1.0
 
 - Create, find, change and delete posts
