@@ -1,5 +1,5 @@
 {
-	"node": "@postaluma/n8n-nodes-postaluma.postaluma",
+	"node": "n8n-nodes-postaluma.postaluma",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Marketing & Content", "Communication"],
