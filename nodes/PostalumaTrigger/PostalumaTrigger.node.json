@@ -1,5 +1,5 @@
 {
-	"node": "@postaluma/n8n-nodes-postaluma.postalumaTrigger",
+	"node": "n8n-nodes-postaluma.postalumaTrigger",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Marketing & Content", "Communication"],
